@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pedro Augusto Lhamas Rezende: estudante de Engenharia Elétrica – Sistemas Eletrônicos na UFJF. Protótipos com ESP32 e Arduino, TI e telefonia VoIP na Nery Telecom, impressão 3D e apps com IA.">
+  <meta name="theme-color" content="#09090b">
+  <meta name="color-scheme" content="dark light">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pedro Augusto Rezende | Eletrônica, automação e IA">
+  <meta property="og:description" content="Estudante de Engenharia Elétrica na UFJF. Da bancada ao protótipo funcional: ESP32, Arduino, impressão 3D e software com IA.">
+  <meta property="og:locale" content="pt_BR">
+  <title>Pedro Augusto Rezende | Eletrônica, automação e IA</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="alternate" hreflang="pt-BR" href="index.html">
+  <link rel="alternate" hreflang="en" href="en.html">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+  <div class="scroll-rail" aria-hidden="true"><span id="scrollPulse"></span></div>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Pedro Rezende, início">PR<span aria-hidden="true"></span></a>
+    <nav class="desktop-nav" aria-label="Navegação principal"><a href="#sobre">Sobre</a><a href="#experiencia">Trajetória</a><a href="#projetos">Projetos</a><a href="#competencias">Competências</a><a href="#contato">Contato</a></nav>
+    <div class="header-actions">
+      <a class="language-switch" href="en.html" lang="en" hreflang="en" aria-label="Read in English" data-language-link>EN</a>
+      <a class="header-cv" href="curriculo.html">Currículo</a>
+      <button class="menu-button" id="menuButton" type="button" hidden aria-controls="mobileMenu" aria-expanded="false" aria-label="Abrir menu" data-open-label="Abrir menu" data-close-label="Fechar menu"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+    <nav class="mobile-menu" id="mobileMenu" hidden aria-label="Navegação móvel"><a href="#sobre">Sobre</a><a href="#experiencia">Trajetória</a><a href="#projetos">Projetos</a><a href="#competencias">Competências</a><a href="#contato">Contato</a><a href="curriculo.html">Currículo</a></nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-copy reveal">
+          <p class="availability"><span aria-hidden="true"></span>Em busca de estágio · remoto ou híbrido</p>
+          <p class="person-name">Pedro Augusto Rezende</p>
+          <h1 id="hero-title">Da bancada ao <span>protótipo funcional.</span></h1>
+          <p class="professional-role">Engenharia Elétrica – Sistemas Eletrônicos · UFJF</p>
+          <p class="hero-intro">Monto protótipos com ESP32 e Arduino, uso solda e osciloscópio na bancada e escrevo o software que conversa com eles. Quero estagiar em eletrônica, automação ou projeto de placas.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projetos">Ver projetos<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="button button-secondary" href="curriculo.html">Ver currículo<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+
+        <figure class="hero-board reveal">
+          <svg class="board-svg" viewBox="0 0 520 440" role="img" aria-labelledby="board-title">
+            <title id="board-title">Ilustração do Help Buddy: placa com ESP32 e tela TFT mostrando um mascote e o status de agentes de IA</title>
+            <defs>
+              <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#2a2a32"/></pattern>
+            </defs>
+            <rect x="10" y="10" width="500" height="420" rx="18" class="pcb" fill="#141419" stroke="#3b3b45" stroke-width="1.5"/>
+            <rect x="10" y="10" width="500" height="420" rx="18" fill="url(#dots)"/>
+            <g class="traces" fill="none" stroke="#5b1d24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M60 400 V330 H140 V300"/>
+              <path d="M90 400 V350 H200 V300"/>
+              <path d="M460 400 V360 H380 V300"/>
+              <path d="M430 400 V380 H320 V300"/>
+              <path d="M40 60 H110 V95"/>
+              <path d="M480 60 H410 V95"/>
+            </g>
+            <g class="traces traces-live" fill="none" stroke="#ff424e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 220">
+              <path d="M60 400 V330 H140 V300"/>
+              <path d="M460 400 V360 H380 V300"/>
+            </g>
+            <g class="holes" fill="#09090b" stroke="#6b6b78" stroke-width="3"><circle cx="38" cy="38" r="9"/><circle cx="482" cy="38" r="9"/><circle cx="38" cy="402" r="9"/><circle cx="482" cy="402" r="9"/></g>
+            <rect x="96" y="80" width="328" height="226" rx="10" class="tft-frame" fill="#1d1d23" stroke="#4c4c57" stroke-width="1.5"/>
+            <rect x="112" y="96" width="296" height="194" rx="4" class="tft" fill="#07070a" stroke="#2b2b33"/>
+            <g class="mascot" fill="#ff424e">
+              <rect class="eye" x="190" y="128" width="34" height="46" rx="12"/>
+              <rect class="eye" x="296" y="128" width="34" height="46" rx="12"/>
+              <path class="mouth" d="M236 196 q24 18 48 0" fill="none" stroke="#ffa2a9" stroke-width="4" stroke-linecap="round"/>
+            </g>
+            <g class="status-rows" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="600" fill="#e4e4ea">
+              <circle class="led led-on" fill="#ff424e" cx="134" cy="236" r="5"/><text x="148" y="240">CLAUDE CODE</text><text x="392" y="240" text-anchor="end" class="muted" fill="#8b8b96" font-weight="400">trabalhando</text>
+              <circle class="led" fill="#4a4a55" cx="134" cy="262" r="5"/><text x="148" y="266">HERMES AGENT</text><text x="392" y="266" text-anchor="end" class="muted" fill="#8b8b96" font-weight="400">livre</text>
+            </g>
+            <rect x="170" y="318" width="180" height="92" rx="6" class="esp" fill="#1b1b21" stroke="#6b6b78" stroke-width="1.5"/>
+            <path class="antenna" fill="none" stroke="#c9a24a" stroke-width="2.5" d="M184 330 h20 v14 h12 v-14 h12 v14 h12 v-14 h12"/>
+            <text x="260" y="384" text-anchor="middle" class="chip-label" fill="#d9d9df" font-family="Manrope, sans-serif" font-size="22" font-weight="700">ESP32</text>
+            <g class="pins" fill="#c9a24a"><rect x="62" y="408" width="10" height="10"/><rect x="82" y="408" width="10" height="10"/><rect x="428" y="408" width="10" height="10"/><rect x="448" y="408" width="10" height="10"/></g>
+          </svg>
+          <figcaption><span>HELP BUDDY</span> Ilustração do projeto: ESP32 + tela TFT.</figcaption>
+        </figure>
+      </div>
+
+      <dl class="hero-stats reveal">
+        <div><dt>5º</dt><dd>período de Engenharia Elétrica na UFJF</dd></div>
+        <div><dt>7</dt><dd>projetos próprios, do firmware à IA</dd></div>
+        <div><dt>3</dt><dd>impressoras 3D operadas e modificadas</dd></div>
+        <div><dt>JF</dt><dd>Juiz de Fora, MG · disponível para remoto</dd></div>
+      </dl>
+    </section>
+
+    <section class="about section" id="sobre" aria-labelledby="about-title">
+      <p class="section-label"><span>01</span>Sobre</p>
+      <div class="about-layout">
+        <h2 id="about-title" class="reveal">Curiosidade é meu método. <span>Construir é como eu aprendo.</span></h2>
+        <div class="prose reveal">
+          <p>Sou Pedro Augusto Lhamas Rezende, estudante de Engenharia Elétrica – Sistemas Eletrônicos na Universidade Federal de Juiz de Fora (UFJF), no 5º período.</p>
+          <p>Na Nery Telecom, parceira B2B da Vivo Empresas, cuido de toda a TI da empresa: suporte aos colegas, manutenção de equipamentos, telefonia VoIP nos clientes e atendimento direto quando aparece um problema para resolver.</p>
+          <p>Fora do trabalho, fico na bancada com ESP32, Arduino, solda e osciloscópio, três impressoras 3D e apps que eu mesmo uso todo dia. Meu objetivo é trabalhar com eletrônica e projeto de placas, inclusive para clientes de fora do Brasil.</p>
+        </div>
+      </div>
+      <div class="career-focus reveal">
+        <span>Objetivo</span>
+        <strong>Estágio de meio período, remoto ou híbrido</strong>
+        <ul class="focus-tags" aria-label="Áreas de interesse"><li>Eletrônica</li><li>Automação</li><li>Projeto de placas</li></ul>
+      </div>
+    </section>
+
+    <section class="experience section" id="experiencia" aria-labelledby="experience-title">
+      <p class="section-label"><span>02</span>Trajetória</p>
+      <div class="section-heading reveal"><h2 id="experience-title">Experiência e formação</h2><p>O atendimento me ensinou a ouvir. A TI me ensinou a resolver. A engenharia está me ensinando a projetar.</p></div>
+      <div class="timeline">
+        <article class="timeline-item current reveal">
+          <p class="timeline-date">out/2023 – mar/2024<br>jan/2026 – atual</p>
+          <div class="timeline-content">
+            <div class="timeline-title"><h3>Consultor de vendas e responsável pela TI</h3><span class="status status-live">Atual</span></div>
+            <p class="organization">Nery Telecom · parceira B2B da Vivo Empresas</p>
+            <p class="detail">Meio período</p>
+            <ul>
+              <li>Respondo por toda a TI da empresa: suporte aos colegas, manutenção dos equipamentos e resolução de problemas técnicos.</li>
+              <li>Atendo os clientes empresariais diretamente e sou a referência para resolver problemas de telefonia e TI, dos clientes e da própria empresa.</li>
+              <li>Configuro e implanto o Vivo Voz Negócio (telefonia VoIP) nos clientes.</li>
+              <li>Criei o Vivo Áudios, analisador de chamadas em Python com modelos de IA locais (para respeitar a LGPD), que gera relatórios para ajudar os colegas a melhorar as ligações.</li>
+              <li>Faço diagnóstico e reparo de computadores e celulares, e também atuo nas vendas de soluções da Vivo Empresas.</li>
+            </ul>
+            <ul class="tags" aria-label="Tecnologias e áreas"><li>Suporte de TI</li><li>VoIP</li><li>Vivo Voz Negócio</li><li>Python</li><li>IA local</li></ul>
+          </div>
+        </article>
+        <article class="timeline-item current reveal">
+          <p class="timeline-date">2022 – atual</p>
+          <div class="timeline-content">
+            <div class="timeline-title"><h3>Engenharia Elétrica – Sistemas Eletrônicos</h3><span class="status status-live">Cursando</span></div>
+            <p class="organization">Universidade Federal de Juiz de Fora (UFJF)</p>
+            <p class="detail">5º período · conclusão prevista para 2029</p>
+            <p class="timeline-text">Disciplinas relevantes: Circuitos Lógicos, Algoritmos, Laboratório de Programação, Laboratório de Eletrotécnica e Expressão Gráfica (desenho auxiliado por computador).</p>
+          </div>
+        </article>
+        <article class="timeline-item reveal">
+          <p class="timeline-date">2026 · cerca de 5 meses</p>
+          <div class="timeline-content">
+            <div class="timeline-title"><h3>Gestão de clientes (freelance)</h3></div>
+            <p class="organization">Fotógrafo profissional</p>
+            <p class="timeline-text">Cuidei do contato com clientes e do agendamento de sessões de foto, e comecei a desenvolver uma plataforma de atendimento por WhatsApp com assistência de IA, em TypeScript.</p>
+          </div>
+        </article>
+        <article class="timeline-item reveal">
+          <p class="timeline-date">2017 – 2018</p>
+          <div class="timeline-content">
+            <div class="timeline-title"><h3>Curso de Informática</h3></div>
+            <p class="organization">SESI SENAI · São João Nepomuceno</p>
+            <p class="timeline-text">Lógica de programação, HTML, CSS e pacote Office.</p>
+          </div>
+        </article>
+        <article class="timeline-item compact reveal">
+          <p class="timeline-date">2019 – 2020</p>
+          <div class="timeline-content">
+            <div class="timeline-title"><h3>Primeiros empregos</h3></div>
+            <p class="timeline-text">Auxiliar administrativo e frentista na Rede de Postos ALE (2020): relatórios, análise de dados, controle fiscal e atendimento. Atendente na Ana Emilia Semijoias (2019): vendas e controle de estoque.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="projects" id="projetos" aria-labelledby="projects-title">
+      <div class="projects-inner">
+        <p class="section-label"><span>03</span>Projetos</p>
+        <div class="section-heading reveal"><h2 id="projects-title">Do problema ao protótipo funcional.</h2><p>Eletrônica primeiro. Depois, os apps e as ferramentas que eu construo e uso no dia a dia.</p></div>
+
+        <h3 class="group-title reveal"><span>// </span>Eletrônica</h3>
+        <article class="project featured reveal">
+          <div class="project-info">
+            <div class="project-heading"><h4>Help Buddy</h4><span class="status">Em fase final</span></div>
+            <p class="project-lead">Um mascote numa tela touch, ligado a um ESP32, que mostra o que meus agentes de código estão fazendo no PC (trabalhando, esperando por mim, terminou ou livre) e quanto já usei da janela de 5 horas do Claude.</p>
+            <p>O firmware em C++ desenha a tela TFT de 2,4" (ILI9341, com touch XPT2046) e se conecta ao Wi-Fi. Um daemon em Node.js no computador acompanha o Claude Code, o Hermes Agent e o Antigravity e envia o estado ao ESP32 por WebSocket. Para incluir outro agente, basta uma linha no daemon.</p>
+            <ul class="tags" aria-label="Tecnologias"><li>ESP32</li><li>C++</li><li>TFT ILI9341</li><li>Touch XPT2046</li><li>Node.js</li><li>WebSocket</li></ul>
+            <a class="project-link" href="https://github.com/pietro00897/esp32-harness-helper">Ver código no GitHub<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </div>
+          <div class="project-visual flow-visual" aria-hidden="true">
+            <div class="flow-node"><small>PC</small><strong>Node.js</strong></div>
+            <div class="flow-wire"><i></i><small>WebSocket</small></div>
+            <div class="flow-node flow-chip"><small>MCU</small><strong>ESP32</strong></div>
+            <div class="flow-wire"><i></i><small>SPI</small></div>
+            <div class="flow-node"><small>Tela</small><strong>TFT</strong></div>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-info">
+            <div class="project-heading"><h4>Persiana automatizada</h4><span class="status">Protótipo funcional</span></div>
+            <p class="project-lead">Um ESP32 e um pequeno motor abrem e fecham uma persiana de rolo.</p>
+            <p>Projeto de automação residencial que junta controle eletrônico e movimento mecânico: o microcontrolador aciona o motor que gira o rolo da persiana.</p>
+            <ul class="tags" aria-label="Tecnologias"><li>ESP32</li><li>Motor</li><li>Automação</li></ul>
+          </div>
+          <div class="project-visual blind-visual" aria-hidden="true">
+            <div class="window">
+              <div class="roller"></div>
+              <div class="blind"></div>
+              <div class="sill"></div>
+            </div>
+            <div class="motor"><small>ESP32</small><i></i><small>MOTOR</small></div>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-info">
+            <div class="project-heading"><h4>Secadora de filamento</h4><span class="status status-muted">Em andamento</span></div>
+            <p class="project-lead">Uma caixa de isopor transformada em secadora para até três carretéis de filamento de 1 kg.</p>
+            <p>Filamento úmido piora a impressão. O projeto usa uma lâmpada cerâmica de 40 W como fonte de calor, ventoinhas de 12 V, controlador de temperatura W3001 e higrômetro com sonda. As peças internas são paramétricas em OpenSCAD, impressas em ABS, e o repositório tem um visualizador 3D da montagem e do fluxo de ar.</p>
+            <ul class="tags" aria-label="Tecnologias"><li>Controle de temperatura</li><li>OpenSCAD</li><li>Impressão 3D</li><li>WebGL</li></ul>
+            <a class="project-link" href="https://github.com/pietro00897/secadora-filamento">Ver projeto no GitHub<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </div>
+          <div class="project-visual dryer-visual" aria-hidden="true">
+            <div class="dryer">
+              <div class="heat"><i></i><i></i><i></i></div>
+              <div class="spool"><i></i></div>
+            </div>
+          </div>
+        </article>
+
+        <h3 class="group-title reveal"><span>// </span>Software com IA</h3>
+        <div class="card-grid">
+          <article class="card reveal">
+            <div class="card-top"><span>TypeScript · IA</span><span class="status status-muted">Em desenvolvimento</span></div>
+            <h4>PrintHub</h4>
+            <p>App próprio que calcula o gasto de filamento e monta o orçamento de cada impressão 3D automaticamente, considerando material, energia, desgaste da máquina, trabalho, taxas e margem. Tem controle de filamentos e impressoras e monitoramento por IA.</p>
+            <a class="project-link" href="https://github.com/pietro00897/printhub">Ver código no GitHub<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </article>
+          <article class="card reveal">
+            <div class="card-top"><span>TypeScript · LangChain</span><span class="status">Em fase final</span></div>
+            <h4>Tutor IA</h4>
+            <p>Tutor adaptativo para estudar as disciplinas da faculdade, com LangChain e APIs de modelos de IA. É um dos apps que eu mais uso no dia a dia.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-top"><span>Python · IA local</span><span class="status">Feito na Nery</span></div>
+            <h4>Vivo Áudios</h4>
+            <p>Analisador de chamadas feito para a Nery Telecom. Usa modelos de IA locais, para respeitar a LGPD, e gera relatórios que ajudam os colegas a melhorar as ligações.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-top"><span>Python · automação</span></div>
+            <h4>Promo3D</h4>
+            <p>Robô que divulga ofertas de impressão 3D no WhatsApp e no Instagram.</p>
+          </article>
+        </div>
+
+        <h3 class="group-title reveal"><span>// </span>Fabricação digital</h3>
+        <div class="card-grid">
+          <article class="card card-printers reveal">
+            <div class="card-top"><span>FDM · Klipper</span></div>
+            <h4>Bancada de impressão 3D</h4>
+            <p>Opero e faço manutenção de três impressoras: Flashforge AD5X, Elegoo Neptune 4 Pro e Bambu Lab A1 mini. Instalei um hotend X1 modificado na Neptune 4 Pro e tenho noções de Klipper, input shaping e calibração de PID.</p>
+            <ul class="printer-list" aria-label="Impressoras"><li>AD5X</li><li>Neptune 4 Pro</li><li>A1 mini</li></ul>
+          </article>
+          <article class="card reveal">
+            <div class="card-top"><span>Fabricação</span><span class="status">Concluído</span></div>
+            <h4>Gabinete para impressora 3D</h4>
+            <p>Gabinete que construí para a minha impressora 3D, do projeto à montagem. A fabricação digital faz parte da forma como eu prototipo.</p>
+          </article>
+        </div>
+        <p class="private-note">Help Buddy, Secadora de filamento e PrintHub têm código aberto no GitHub. Os outros repositórios ainda são privados, então aqui mostro o que cada um faz, sem expor código nem dados de clientes. As ilustrações representam os projetos e não são fotografias.</p>
+      </div>
+    </section>
+
+    <section class="skills section" id="competencias" aria-labelledby="skills-title">
+      <p class="section-label"><span>04</span>Competências</p>
+      <div class="section-heading reveal"><h2 id="skills-title">Ferramentas da bancada e do código.</h2><p>O que eu pratico hoje, com o contexto de onde uso cada coisa.</p></div>
+      <div class="skills-grid">
+        <article class="skill reveal"><span class="skill-index">01</span><h3>Eletrônica</h3><p>ESP32 e Arduino, solda, medições com osciloscópio, desenho de placas no Altium (minicurso) e leitura de boardview no OpenBoardView.</p></article>
+        <article class="skill reveal"><span class="skill-index">02</span><h3>Programação</h3><p>C++ (Arduino e ESP32), HTML, CSS, JavaScript, TypeScript, Python e Node.js. Git e GitHub. Noções de Docker.</p></article>
+        <article class="skill reveal"><span class="skill-index">03</span><h3>Inteligência artificial</h3><p>Desenvolvimento de software com agentes de IA (Claude Code, Codex, Antigravity e Hermes Agent), APIs de modelos (Anthropic, Google e OpenRouter), LangChain, criação de skills para o Claude e modelos locais para analisar dados com privacidade.</p></article>
+        <article class="skill reveal"><span class="skill-index">04</span><h3>Suporte e telecom</h3><p>Suporte técnico a clientes empresariais, diagnóstico e reparo de computadores e celulares, telefonia VoIP empresarial (Vivo Voz Negócio) e comunicação clara com o cliente.</p></article>
+        <article class="skill reveal"><span class="skill-index">05</span><h3>Fabricação</h3><p>Impressão 3D FDM, com noções de Klipper, input shaping e calibração de PID. Algumas modelagens no Fusion 360.</p></article>
+        <article class="skill reveal"><span class="skill-index">06</span><h3>Idiomas</h3><p>Português nativo. Inglês com leitura e compreensão avançadas e conversação intermediária (CCAA, 2013 – 2017).</p></article>
+      </div>
+      <div class="ai-note reveal">
+        <h3>Como eu uso IA</h3>
+        <p>Uso IA para programar, pesquisar e testar ideias mais rápido. A definição do problema, as decisões do projeto e a montagem dos protótipos físicos são minhas, e eu reviso e testo o que a IA ajuda a produzir.</p>
+      </div>
+    </section>
+
+    <section class="contact" id="contato" aria-labelledby="contact-title">
+      <div class="contact-inner">
+        <p class="section-label"><span>05</span>Contato</p>
+        <h2 id="contact-title">Tem uma vaga ou um problema interessante?</h2>
+        <p>Busco estágio de meio período, remoto ou híbrido, em eletrônica, automação ou projeto de placas.</p>
+        <a class="contact-email" href="mailto:pedrolhamas6@gmail.com">pedrolhamas6@gmail.com<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <div class="contact-links">
+          <a href="https://www.linkedin.com/in/pedro-augusto-lhamas-rezende-9908381b9/">LinkedIn<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          <a href="https://github.com/pietro00897">GitHub<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          <a href="curriculo.html">Ver currículo<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><p>© 2026 Pedro Augusto Lhamas Rezende</p><p>Juiz de Fora, MG · Brasil</p><a href="#inicio">Voltar ao início<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></footer>
+</body>
+</html>
